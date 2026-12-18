@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KinesiActive — Christian Grandi, Kinesiologo</title>
+<meta name="claude:search" content="Sito personale di Christian Grandi, kinesiologo, che lavora presso il Centro Sinergie di Movimento a Biella. Presenta i servizi del centro (personal training, terza età, gruppi femminili, domicilio per anziani in arrivo), le schede personalizzate e il consulto gratuito via WhatsApp. Stile oro, bianco e nero con grandi titoli in grassetto.">
+<meta name="description" content="Christian Grandi, kinesiologo al Centro Sinergie di Movimento, Biella. Schede di allenamento personalizzate: ripresa funzionale, performance sportiva, miglioramento personale. Primo consulto gratuito.">
+<meta name="theme-color" content="#BF9618">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --gold:#BF9618; --gold-deep:#9C7A0E; --ink:#1A1A1A; --paper:#FFFFFF; --soft:#F6EFD9;
+  --bg:var(--gold); --surface:var(--paper); --text:var(--ink); --on-bg:#FFFFFF;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){ --surface:#242220; --text:#F3EEE0; --soft:#2E2A22; --bg:#8A6D0F; }
+}
+:root[data-theme="dark"]{ --surface:#242220; --text:#F3EEE0; --soft:#2E2A22; --bg:#8A6D0F; }
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:'Jost','Century Gothic','Futura',system-ui,sans-serif;background:var(--bg);color:var(--on-bg);line-height:1.55;font-size:18px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+header{position:sticky;top:0;z-index:20;padding-top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:2px solid rgba(255,255,255,.35);transition:background-color .35s ease,color .35s ease,border-color .35s ease}
+header.glass{background:color-mix(in srgb,var(--bg) 26%,transparent);color:var(--text);-webkit-backdrop-filter:blur(16px) saturate(1.5);backdrop-filter:blur(16px) saturate(1.5);border-bottom-color:color-mix(in srgb,var(--bg) 45%,transparent)}
+header.glass .btn-white{background:var(--gold);color:#fff}
+header.glass .btn-white:hover{background:var(--ink)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:64px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+.brand{font-weight:800;font-size:1.4rem;text-decoration:none;letter-spacing:-.01em}
+.brand small{display:block;font-weight:500;font-size:.72rem;opacity:.9;letter-spacing:0}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:600;font-size:.95rem}
+nav a:hover{text-decoration:underline;text-underline-offset:4px}
+
+.btn{display:inline-block;font:inherit;font-weight:700;text-decoration:none;padding:14px 26px;border-radius:999px;border:2px solid transparent;cursor:pointer}
+.btn-white{background:#fff;color:var(--ink)}
+.btn-white:hover{background:var(--ink);color:#fff}
+.btn-line{border-color:#fff;color:#fff}
+.btn-line:hover{background:#fff;color:var(--ink)}
+.btn-gold{background:var(--gold);color:#fff}
+.btn-gold:hover{background:var(--ink)}
+
+.hero{padding:56px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.02;margin:0 0 20px;font-weight:800;letter-spacing:-.02em}
+.hero p.lead{font-size:1.2rem;max-width:34ch;margin:0 0 28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.disc{background:#fff;color:var(--ink);border-radius:50%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12%;width:100%;max-width:420px;justify-self:center}
+.disc .who{font-weight:500;font-size:1.05rem;margin:0}
+.disc .name{font-weight:800;font-size:clamp(1.9rem,5vw,2.9rem);line-height:1;letter-spacing:-.02em;margin:2px 0 4px}
+.disc .role{font-weight:700;color:var(--gold-deep);font-size:clamp(1rem,2.6vw,1.35rem);margin:0 0 14px}
+.disc .where{font-weight:700;font-size:clamp(.95rem,2.4vw,1.2rem);margin:0;border-top:2px solid var(--gold);padding-top:12px}
+.disc .where span{display:block;font-weight:500;font-size:.85em;opacity:.85}
+
+section.panel{background:var(--surface);color:var(--text);padding:72px 0}
+section.panel.alt{background:var(--soft)}
+section.panel h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.08;margin:0 0 18px;font-weight:800;letter-spacing:-.015em;max-width:20ch}
+section.panel h3{font-size:1.25rem;margin:0 0 6px;font-weight:700}
+.muted{max-width:60ch}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.tirocinio{border-left:6px solid var(--gold);padding:4px 0 4px 20px;margin-top:8px}
+.tirocinio p{margin:0}
+
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:32px;border-top:3px solid var(--text)}
+.grid article{padding:24px 24px 28px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
+.grid article:nth-child(odd){border-right:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
+.grid article:nth-child(even){padding-left:24px}
+.grid h3{color:var(--gold-deep)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .grid h3{color:#E3BC47}}
+:root[data-theme="dark"] .grid h3{color:#E3BC47}
+
+ol.steps{list-style:none;counter-reset:s;margin:32px 0 0;padding:0;display:grid;gap:0}
+ol.steps li{counter-increment:s;display:grid;grid-template-columns:64px 1fr;gap:16px;padding:20px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
+ol.steps li::before{content:counter(s);width:52px;height:52px;border-radius:50%;background:var(--gold);color:#fff;font-weight:800;font-size:1.4rem;display:flex;align-items:center;justify-content:center}
+ol.steps p{margin:0}
+.note{margin-top:28px;padding:18px 22px;background:var(--soft);border-radius:14px;max-width:62ch}
+.alt .note{background:var(--surface)}
+
+.contact{padding:72px 0 56px;text-align:center}
+.contact h2{font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;margin:0 auto 12px;max-width:16ch;font-weight:800;letter-spacing:-.02em}
+.contact p{margin:0 auto 28px;max-width:44ch}
+.links{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.addr{margin-top:40px;font-weight:600}
+footer{padding:0 0 32px;text-align:center;font-size:.9rem;opacity:.9}
+
+@media (max-width:820px){
+  .hero .wrap,.two{grid-template-columns:1fr}
+  .hero{padding:36px 0 48px}
+  .disc{max-width:320px;order:-1}
+  .grid{grid-template-columns:1fr}
+  .grid article:nth-child(odd){border-right:0}
+  .grid article:nth-child(even){padding-left:0}
+  nav ul{gap:14px}
+}
+</style>
+</head>
+<body id="top">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#top">KinesiActive<small>Christian Grandi</small></a>
+    <nav aria-label="Principale">
+      <ul>
+        <li><a href="#kinesiologo-section">Il kinesiologo</a></li>
+        <li><a href="#chi-sono">Chi sono</a></li>
+        <li><a href="#servizi">Servizi al centro</a></li>
+        <li><a href="#programmi">Schede personalizzate</a></li>
+        <li><a href="#come-funziona">Come funziona</a></li>
+        <li><a href="#contatti">Contatti</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn-white" href="https://wa.me/393911359875">Scrivimi su WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>Allenamento su misura, dal recupero alla performance.</h1>
+        <p class="lead">Percorsi di kinesiologia e personal training costruiti sull’obiettivo reale di ogni persona: non una scheda uguale per tutti, ma un programma pensato per te.</p>
+        <div class="cta">
+          <a class="btn btn-white" href="https://wa.me/393911359875">Prenota il consulto gratuito</a>
+          <a class="btn btn-line" href="#programmi">Scopri i percorsi</a>
+        </div>
+      </div>
+      <div class="disc" role="img" aria-label="Christian Grandi, kinesiologo, presso il Centro Sinergie di Movimento, Biella">
+        <p class="who">Christian Grandi</p>
+        <p class="name">KinesiActive</p>
+        <p class="role">Kinesiologo</p>
+        <p class="where"><span>presso</span>Centro Sinergie di Movimento · Biella</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="kinesiologo-section">
+    <div class="wrap two">
+      <h2>Chi è e cosa fa il kinesiologo?</h2>
+      <div>
+        <p class="muted">La scienza del movimento al servizio della tua salute. Scopri la figura professionale che studia e gestisce il movimento umano per migliorare il tuo benessere psicofisico.</p>
+        <a class="btn btn-gold" href="#kinesiologo-section">Scopri di più sul kinesiologo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel alt" id="chi-sono">
+    <div class="wrap two">
+      <div>
+        <h2>Un metodo che nasce dallo studio e dalla pratica clinica.</h2>
+      </div>
+      <div>
+        <p class="muted">Mi chiamo Christian Grandi. Costruisco percorsi di allenamento personalizzati partendo sempre dall’obiettivo finale della persona: una gara da preparare, un rientro dopo un infortunio, la performance di squadra, o semplicemente stare meglio nel proprio corpo.</p>
+        <div class="tirocinio">
+          <h3>Tirocinio — SUISM, Centro di Medicina e Prevenzione</h3>
+          <p>Tirocinio formativo presso il centro SUISM, affiliato a UNITO, dove ho seguito pazienti reali lungo l’intero percorso di ripresa funzionale.</p>
+        </div>
+        <p class="muted" style="margin-top:20px">Ricevo al Centro Sinergie di Movimento, a Biella.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="servizi">
+    <div class="wrap">
+      <h2>I servizi al Centro Sinergie di Movimento.</h2>
+      <p class="muted">Allenamenti seguiti in studio, a Biella, in sedute singole o in piccoli gruppi, pensati per ogni età e per ogni livello di partenza.</p>
+      <div class="grid">
+        <article><h3>Personal training, singolo o in gruppo</h3><p>Sedute di allenamento funzionale e circuiti aerobico-metabolici, per tutte le fasce d’età. Puoi allenarti da solo con me oppure in piccoli gruppi.</p></article>
+        <article><h3>Allenamento per la terza età</h3><p>Percorsi di mantenimento per le persone anziane: lavoriamo su deambulazione ed equilibrio e manteniamo il tono muscolare, per muoversi con sicurezza ogni giorno.</p></article>
+        <article><h3>Gruppi al femminile</h3><p>Classi dedicate alle donne, con circuiti aerobici e allenamento di ritonificazione muscolare.</p></article>
+        <article><h3>Allenamento a domicilio per anziani</h3><p>Presto sarà disponibile anche l’allenamento funzionale a casa tua: veniamo noi da te, senza che tu debba spostarti.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel alt" id="programmi">
+    <div class="wrap">
+      <h2>Ogni scheda parte da un obiettivo diverso.</h2>
+      <p class="muted">Oltre ai servizi in studio, costruisco schede di allenamento personalizzate, un servizio mio che nasce dal tuo obiettivo. Cambiano tipologia, intensità e struttura in base a cosa stai cercando. Ecco i percorsi principali che seguo:</p>
+      <div class="grid">
+        <article><h3>Ripresa funzionale</h3><p>Rientro graduale al movimento dopo un infortunio, con progressione controllata e obiettivi intermedi.</p></article>
+        <article><h3>Performance sportiva</h3><p>Miglioramento delle capacità atletiche per singoli atleti o all’interno di una squadra, su misura per lo sport praticato.</p></article>
+        <article><h3>Preparazione a competizioni</h3><p>Programmazione mirata verso una data e un obiettivo agonistico definito.</p></article>
+        <article><h3>Miglioramento personale</h3><p>Percorsi di fitness generale o legati a uno sport specifico, per chi vuole semplicemente allenarsi meglio.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="come-funziona">
+    <div class="wrap">
+      <h2>Dal primo contatto alla tua scheda personalizzata.</h2>
+      <ol class="steps">
+        <li><div><h3>Consulto gratuito</h3><p>Parliamo del tuo obiettivo, della tua storia sportiva e, se rilevante, del tuo percorso clinico. Nessun costo, nessun impegno.</p></div></li>
+        <li><div><h3>Valutazione e preventivo</h3><p>In base a quanto emerso, ti propongo il percorso più adatto con un preventivo su misura: prezzo e struttura della scheda dipendono dalla richiesta.</p></div></li>
+        <li><div><h3>Scheda personalizzata</h3><p>Costruisco il programma di allenamento specificamente per te, tenendo conto di obiettivi, tempi e vincoli individuali.</p></div></li>
+        <li><div><h3>Percorso e aggiornamenti</h3><p>Ti seguo nel tempo, con aggiornamenti e adattamenti della scheda in base ai progressi.</p></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="contact" id="contatti">
+    <div class="wrap">
+      <h2>Iniziamo con una chiacchierata, senza impegno.</h2>
+      <p>Scrivimi con il canale che preferisci: rispondo sempre io.</p>
+      <div class="links">
+        <a class="btn btn-white" href="https://wa.me/393911359875">WhatsApp +39 391 135 9875</a>
+        <a class="btn btn-line" href="mailto:christiangrandigd@gmail.com">Email christiangrandigd@gmail.com</a>
+        <a class="btn btn-line" href="https://instagram.com/chri__grandi">Instagram @chri__grandi</a>
+      </div>
+      <p class="addr">Per maggiori informazioni sui servizi in studio, rivolgiti al Centro Sinergie di Movimento.<br>Viale G. Matteotti 21 — Biella</p>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">Christian Grandi — Kinesiologo</div></footer>
+<script>
+(function(){var h=document.querySelector('header');function f(){h.classList.toggle('glass',window.scrollY>40)}f();window.addEventListener('scroll',f,{passive:true})})();
+</script>
+</body>
+</html>

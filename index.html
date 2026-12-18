@@ -67,6 +67,16 @@ section.panel h3{font-size:1.25rem;margin:0 0 6px;font-weight:700}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
 .tirocinio{border-left:6px solid var(--gold);padding:4px 0 4px 20px;margin-top:8px}
 .tirocinio p{margin:0}
+.more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s ease}
+.more.open{grid-template-rows:1fr}
+.more>.wrap{overflow:hidden;min-height:0;width:100%}
+.more-inner{margin-top:40px;max-width:68ch;border-left:6px solid var(--gold);padding-left:24px}
+.more-inner h3{margin:28px 0 8px;font-size:1.3rem}
+.more-inner h3:first-child{margin-top:0}
+.more-inner p{margin:0 0 14px}
+.more-inner ul{margin:0 0 14px;padding-left:20px}
+.more-inner li{margin-bottom:10px}
+@media (prefers-reduced-motion:reduce){.more{transition:none}}
 
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:32px;border-top:3px solid var(--text)}
 .grid article{padding:24px 24px 28px 0;border-bottom:1px solid color-mix(in srgb,var(--text) 25%,transparent)}
@@ -144,7 +154,23 @@ footer{padding:0 0 32px;text-align:center;font-size:.9rem;opacity:.9}
       <h2>Chi è e cosa fa il kinesiologo?</h2>
       <div>
         <p class="muted">La scienza del movimento al servizio della tua salute. Scopri la figura professionale che studia e gestisce il movimento umano per migliorare il tuo benessere psicofisico.</p>
-        <a class="btn btn-gold" href="#kinesiologo-section">Scopri di più sul kinesiologo</a>
+        <button type="button" class="btn btn-gold" id="kine-toggle" aria-expanded="false" aria-controls="kinesiologo-more">Scopri di più sul kinesiologo</button>
+      </div>
+    </div>
+    <div class="more" id="kinesiologo-more" aria-hidden="true">
+      <div class="wrap">
+        <div class="more-inner">
+          <p>Il kinesiologo (dal greco <em>kìnesis</em>, movimento, e <em>lògos</em>, studio) è il professionista esperto nelle scienze motorie, laureato appositamente per studiare, valutare e gestire il movimento umano in tutte le sue forme. Non è un medico né un fisioterapista clinico, ma lo specialista del corpo in movimento: il suo obiettivo principale è ottimizzare l’efficienza fisica, prevenire i traumi e migliorare la qualità della vita attraverso l’esercizio mirato.</p>
+          <h3>In quali ambiti opera?</h3>
+          <ul>
+            <li><strong>Prevenzione e Benessere:</strong> combatte la sedentarietà e progetta programmi di attività fisica adattata per contrastare patologie metaboliche (come diabete o ipertensione).</li>
+            <li><strong>Riatletizzazione e Postura:</strong> lavora sulla correzione degli squilibri posturali e guida il cliente nel recupero della piena funzionalità dopo un infortunio, completando il percorso riabilitativo medico.</li>
+            <li><strong>Prestazione Sportiva:</strong> ottimizza la performance di atleti e appassionati migliorando coordinazione, forza ed efficienza biomeccanica.</li>
+          </ul>
+          <h3>Un approccio fondato sulla scienza</h3>
+          <p>La chinesiologia poggia le sue basi su evidenze scientifiche derivate da anatomia, fisiologia e biomeccanica. La letteratura scientifica internazionale (come gli studi pubblicati su riviste di Sports Medicine e Human Movement Science) dimostra come il movimento strutturato e somministrato da un kinesiologo riduca l’infiammazione cronica, protegga la salute cardiovascolare e rallenti l’invecchiamento muscolare e osseo.</p>
+          <p>Affidarsi a un kinesiologo significa scegliere un percorso basato sulla scienza del movimento, cucito sartorialmente sulle tue reali esigenze biologiche e funzionali.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -219,6 +245,7 @@ footer{padding:0 0 32px;text-align:center;font-size:.9rem;opacity:.9}
 <footer><div class="wrap">Christian Grandi — Kinesiologo</div></footer>
 <script>
 (function(){var h=document.querySelector('header');function f(){h.classList.toggle('glass',window.scrollY>40)}f();window.addEventListener('scroll',f,{passive:true})})();
+(function(){var b=document.getElementById('kine-toggle'),m=document.getElementById('kinesiologo-more');b.addEventListener('click',function(){var o=m.classList.toggle('open');b.setAttribute('aria-expanded',o);m.setAttribute('aria-hidden',!o);b.textContent=o?'Chiudi':'Scopri di pi\u00f9 sul kinesiologo'})})();
 </script>
 </body>
 </html>
